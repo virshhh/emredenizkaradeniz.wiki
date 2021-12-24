@@ -23,4 +23,4 @@ The Anonymous team
 
 Be alert to emails that request account information or urgent action. Virshhh will NEVER ask you for your password via email. Be cautious of websites with irregular addresses or those that offer unofficial Anonymous downloads. You will always sign in via a secure connection, and we ask you to ensure that the address in your TOR browser begins exactly like this https://www.virshhh.webs.com
 
-© 2017-2018 - Virshhh (23).All rights reserved.
+© 2017-2022 - Virshhh (23).All rights reserved.
